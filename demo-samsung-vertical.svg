@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img">
+<title>Coupon or trade-in?</title>
+<rect width="720" height="1280" fill="#091421"/>
+<path d="M56 100h608" stroke="#58e9d8" stroke-width="8"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="56" y="260" font-size="25" fill="#58e9d8" font-weight="700">ZOZOPEAK LAB</text>
+<text x="56" y="340" font-size="46" fill="#f7fafb" font-weight="700">Coupon or trade-in?</text>
+<rect x="56" y="390" width="608" height="178" rx="22" fill="#14273a"/>
+<text x="88" y="443" font-size="29" fill="#b7d1e1" font-weight="700">Trade-in</text>
+<text x="88" y="521" font-size="57" fill="#58e9d8" font-weight="700">$800</text>
+<rect x="56" y="605" width="608" height="178" rx="22" fill="#14273a"/>
+<text x="88" y="658" font-size="29" fill="#b7d1e1" font-weight="700">Coupon + resale</text>
+<text x="88" y="736" font-size="57" fill="#58e9d8" font-weight="700">$770</text>
+<text x="56" y="880" font-size="30" fill="#f7fafb" font-weight="700">Coupon + resale wins by $30</text>
+<text x="56" y="1060" font-size="22" fill="#afc4d2" font-weight="700">SYNTHETIC EXAMPLE · NOT LIVE DATA</text>
+</g></svg>

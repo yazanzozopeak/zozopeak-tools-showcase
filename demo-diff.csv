@@ -1,0 +1,2 @@
+page,status,clicks_before,clicks_after,clicks_delta,impressions_before,impressions_after,impressions_delta,ctr_before_pct,ctr_after_pct
+https://example.com/guide,retained,24,36,12,1200,1500,300,2.0000,2.4000
