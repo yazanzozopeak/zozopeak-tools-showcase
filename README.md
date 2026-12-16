@@ -24,7 +24,7 @@ When the trade-in checkout is $800 and the coupon checkout is $920, you need $12
 python3 break_even.py --trade-final 800 --coupon-final 920 --resale-net 150
 ```
 
-[Example output](demo-break-even.txt) · [Python source](break_even.py) · [Interactive Samsung savings guide on ZoZoPeak](https://zozopeak.com/compare/samsung-deals-discounts) · [Editable 9:16 graphic](demo-samsung-vertical.svg)
+[Example output](demo-break-even.txt) · [Python source](break_even.py) · [Editable 9:16 graphic](demo-samsung-vertical.svg)
 
 ![Hypothetical Samsung trade-in cost of $800 versus $770 for the coupon and resale route](demo-samsung.png)
 
