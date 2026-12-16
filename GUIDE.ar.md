@@ -22,6 +22,6 @@ python3 compare.py demo-before.csv demo-after.csv > result.csv
 python3 break_even.py --trade-final 800 --coupon-final 920 --resale-net 150
 ```
 
-[النتيجة](demo-break-even.txt) · [الكود](break_even.py) · [الدليل التفاعلي](https://zozopeak.com/compare/samsung-deals-discounts)
+[النتيجة](demo-break-even.txt) · [الكود](break_even.py)
 
 ![رسم يوضح فرق التكلفة بين الكوبون مع البيع والمقايضة](demo-samsung.png)
