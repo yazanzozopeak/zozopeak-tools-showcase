@@ -1,5 +1,7 @@
 # ZoZoPeaK Tools: Search Console CSV Comparison & Samsung Savings Calculator
 
+**Looking for another ZoZoPeak project?** [Browse all public projects by category | تصفّح دليل المشاريع والتصاميم](PROJECTS.md).
+
 Two Python tools you can run locally, with no account, API key, or third-party dependencies. [العربية](GUIDE.ar.md)
 
 ## Compare Google Search Console exports
