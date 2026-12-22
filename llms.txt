@@ -6,6 +6,7 @@ This project index is maintained in the public GitHub Tools Showcase repository.
 
 ## Directory files
 
+- [Expanded project index](https://raw.githubusercontent.com/yazanzozopeak/zozopeak-tools-showcase/main/llms-full.txt): compact factual records for all 18 public projects, including current README, example, stack, keywords and license status.
 - [Machine-readable project catalog](https://raw.githubusercontent.com/yazanzozopeak/zozopeak-tools-showcase/main/projects.json): JSON index with IDs, Arabic titles, categories, stack, keywords, repository, README, verified example path, demo URLs and licensing status.
 - [Public project directory](https://raw.githubusercontent.com/yazanzozopeak/zozopeak-tools-showcase/main/PROJECTS.md): human-readable bilingual category tables and interactive links.
 - [Tools Showcase README](https://raw.githubusercontent.com/yazanzozopeak/zozopeak-tools-showcase/main/README.md): the local Python utilities and project navigation.
