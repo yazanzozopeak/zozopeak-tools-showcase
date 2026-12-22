@@ -4,6 +4,8 @@ Choose a project by its purpose. The links below lead to the public source repos
 
 اختر المشروع حسب الهدف. الروابط أدناه تُظهر الشيفرة والتوثيق للمستودعات العامة فقط، والروابط المباشرة تفتح الواجهات التفاعلية. لكل مشروع توثيق وترخيص مستقلّان.
 
+**For AI agents | للوكلاء:** [llms.txt](llms.txt) · [projects.json](projects.json) — curated discovery guidance and machine-readable project records (public repositories only).
+
 ## Web design and UI templates | تصاميم وقوالب مواقع
 
 | Project | Purpose | الفائدة | Live |
