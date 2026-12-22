@@ -1,12 +1,12 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "title": "ZoZoPeak public project directory",
   "reviewed_on": "2026-12-22",
   "source": "Public GitHub repositories and their README and referenced example files. This is a directory snapshot, not a fresh runtime assessment.",
   "count": 18,
   "license_policy": "Public visibility is not a reuse license. MIT is marked only when a repository-level LICENSE file was inspected; source and dependency terms may differ. Null means not verified.",
   "agent_guidance": [
-    "Search by category, title, title_ar, keywords, stack and use_case.",
+    "Search by category, title, title_ar, keywords, keywords_ar, stack, use_case and use_case_ar. Normalize Arabic diacritics, tatweel and alif/yaa variants for literal matching; use the current README to disambiguate.",
     "Open readme_raw_url and the current example before recommending or implementing. Verify URLs, default branch, feature claims, licensing and compatibility using current authoritative files.",
     "Do not infer production hosting, test success, or network access from a demo or source listing. Distinguish synthetic examples and actual live demos.",
     "Prefer direct repository documentation over this snapshot when facts conflict. Do not infer a license from public visibility."
@@ -68,7 +68,16 @@
         "spdx_id": "MIT",
         "url": "https://github.com/yazanzozopeak/button-evolution/blob/main/LICENSE",
         "note": "MIT; see CREDITS.md for per-source notices."
-      }
+      },
+      "keywords_ar": [
+        "تصميم أزرار",
+        "مقارنة الأزرار",
+        "قوالب مواقع",
+        "أزرار سي إس إس",
+        "تصميم متجاوب",
+        "الوضع الفاتح والداكن"
+      ],
+      "use_case_ar": "مقارنة 100 تصميم زر قبل التطوير وبعده ونسخ المكونات، أو تصفّح 10 قوالب مواقع كاملة (40 صفحة)."
     },
     {
       "id": "design-chronicle",
@@ -102,7 +111,16 @@
         "spdx_id": "MIT",
         "url": "https://github.com/yazanzozopeak/design-chronicle/blob/zozopeak-monochrome-burgundy/LICENSE",
         "note": "MIT; upstream ShadcnStore credit and license retained."
-      }
+      },
+      "keywords_ar": [
+        "لوحة تحكم الاشتراكات",
+        "لوحة اشتراكات",
+        "داشبورد SaaS",
+        "صفحة تعريفية",
+        "ثيم خمري",
+        "وضع ليلي"
+      ],
+      "use_case_ar": "لوحة إدارة اشتراكات SaaS مع صفحة هبوط مرافقة، بألوان خمري وأسود وأبيض مائل للبيج في الوضعين الفاتح والداكن، مع الحفاظ على تخطيط المصدر."
     },
     {
       "id": "design-signal-public",
@@ -136,7 +154,16 @@
         "spdx_id": "MIT",
         "url": "https://github.com/yazanzozopeak/design-signal-public/blob/main/LICENSE",
         "note": "MIT; upstream creator notice and dependency licenses documented in README."
-      }
+      },
+      "keywords_ar": [
+        "بورتفوليو",
+        "معرض أعمال متجاوب",
+        "موقع شخصي",
+        "قالب ثابت",
+        "جزيئات WebGL",
+        "خلفية متحركة"
+      ],
+      "use_case_ar": "قالب معرض أعمال متجاوب ثابت مع الوضعين الفاتح والداكن بالخمري، وجزيئات WebGL وبديل CSS."
     },
     {
       "id": "agent-skills-lab",
@@ -167,7 +194,16 @@
         "spdx_id": null,
         "url": null,
         "note": "README explicitly states no open-source license added."
-      }
+      },
+      "keywords_ar": [
+        "مهارات الوكلاء",
+        "التحقق من المصادر",
+        "حداثة المصادر",
+        "التحقق من الأدلة",
+        "ضمان الجودة",
+        "إتاحة الوصول"
+      ],
+      "use_case_ar": "سير عمل قابل لإعادة الاستخدام للوكلاء للتحقق من الأدلة وحداثة المصادر وضمان الجودة وإمكانية الوصول."
     },
     {
       "id": "landing-page-agent-kit",
@@ -203,7 +239,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "قالب صفحة هبوط",
+        "بناء لاندينغ بيج",
+        "سكل تصميم مواقع",
+        "فحص القبول",
+        "خرائط تصميم",
+        "تحسين الظهور"
+      ],
+      "use_case_ar": "دليل الوكيل لجمع متطلبات صفحة هبوط، مع أطلس تصميم وقالب بداية وفحص القبول؛ ليس خدمة استضافة أو جمع عملاء محتملين."
     },
     {
       "id": "telegram-service-agent-kit",
@@ -234,7 +279,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "إنشاء بوت تلغرام",
+        "بوت تيليجرام",
+        "محادثة خاصة تيليجرام",
+        "روبوت محادثة",
+        "مهارة بايثون",
+        "تجربة يدوية"
+      ],
+      "use_case_ar": "تجربة بوت محادثة خاصة ضمن تيليجرام بلغتين ومهارة قابلة لإعادة الاستخدام؛ جلسة يدوية اختيارية مدتها خمس دقائق وليست استضافة دائمة."
     },
     {
       "id": "reverse-skill-compiler",
@@ -266,7 +320,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "تحويل طلبات الدمج إلى مهارات",
+        "استنباط قواعد إصلاح",
+        "تحليل تعديلات غيت هب",
+        "مهارات من PR",
+        "اختبار التراجع",
+        "تحليل دون اتصال"
+      ],
+      "use_case_ar": "تحويل طلبات دمج GitHub المركّزة والمنفّذة إلى مهارات قابلة لإعادة الاستخدام واختبارات تراجع محلية، مع وضع دون اتصال."
     },
     {
       "id": "verify-test-receipts",
@@ -298,7 +361,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "التحقق من الاختبارات",
+        "دليل تنفيذ الاختبار",
+        "إثبات تشغيل الفحوص",
+        "تقرير اختبار",
+        "صلاحية الدليل",
+        "فحوص CI"
+      ],
+      "use_case_ar": "التحقق مما إذا كانت الاختبارات قد شُغّلت فعلاً، وهل ينطبق دليل تنفيذ الاختبار على حالة الكود التي اختُبرت."
     },
     {
       "id": "keep-agent-edits-in-scope",
@@ -330,7 +402,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "نطاق تعديل الوكيل",
+        "فروق غيت",
+        "مراجعة تغييرات موجودة",
+        "تعديلات غير ملتزمة",
+        "ضبط صلاحيات التعديل",
+        "مراجعة Git diff"
+      ],
+      "use_case_ar": "تمييز تغييرات المستخدم الموجودة مسبقاً عن تعديلات الوكيل ومراجعة الفروق المهيأة وغير المهيأة وفق نطاق العمل المصرّح."
     },
     {
       "id": "stabilize-visual-tests",
@@ -363,7 +444,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "اختبارات بصرية",
+        "اختبار لقطات الشاشة",
+        "اختلاف الخطوط",
+        "انحراف سكرين شوت",
+        "اختبار Playwright",
+        "تراجع بصري"
+      ],
+      "use_case_ar": "تشخيص اختلاف لقطات الشاشة في CI واختلاف بيئة المتصفح والخطوط البديلة، والمقارنة بعيّنة اصطناعية معروفة."
     },
     {
       "id": "review-typecheck-suppressions",
@@ -395,7 +485,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "إخفاء أخطاء TypeScript",
+        "تايب سكربت",
+        "تحليل ثابت",
+        "مراجعة تجاهل التشخيص",
+        "فحص باتش",
+        "فحص رقعة"
+      ],
+      "use_case_ar": "ماسح رقع للقراءة فقط يرصد المرشحات لتعطيل تشخيص TypeScript؛ يلزم التأكد باستخدام المترجم الفعلي."
     },
     {
       "id": "visual-tools-lab",
@@ -427,7 +526,16 @@
         "spdx_id": null,
         "url": null,
         "note": "README explicitly states no open-source license added."
-      }
+      },
+      "keywords_ar": [
+        "تباين الألوان",
+        "تحرير الصور محليا",
+        "أدوات متصفح دون اتصال",
+        "تصميم واجهات",
+        "عرض البيانات",
+        "إمكانية الوصول"
+      ],
+      "use_case_ar": "أدوات مستقلة داخل المتصفح لتحرير الصور والتخطيط وإمكانية الوصول والبيانات؛ استخدام محلي مع أمثلة اصطناعية."
     },
     {
       "id": "frame-window-calculator",
@@ -459,7 +567,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "مدة إطارات الفيديو",
+        "حساب فريمات",
+        "حاسبة FPS",
+        "تايم كود",
+        "مدة المقطع",
+        "مونتاج فيديو"
+      ],
+      "use_case_ar": "حساب مدة نطاق إطارات الفيديو ومقارنة الزمن المنقضي مع رمز الزمن غير الإسقاطي (non-drop-frame)."
     },
     {
       "id": "zozopeak-motion-lab",
@@ -491,7 +608,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "تدفق بصري",
+        "تدفق ضوئي",
+        "أسهم اتجاه الحركة",
+        "رؤية حاسوبية",
+        "تحليل حركة الفيديو",
+        "تصدير CSV"
+      ],
+      "use_case_ar": "رسم أسهم اتجاه الحركة بألوان حسب التدفق البصري وتصدير عدد السمات لكل إطار بصيغة CSV؛ لا يحدد الأشياء ولا يقدّر السرعة في العالم الحقيقي."
     },
     {
       "id": "zozo-code-loops",
@@ -523,7 +649,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "فن توليدي عمودي",
+        "موشن برمجي",
+        "برمجة إبداعية",
+        "حلقات رسوم متحركة",
+        "مشاهد فيديو عمودية",
+        "أنيميشن جافاسكربت"
+      ],
+      "use_case_ar": "عشرون مشهداً عمودياً من البرمجة الإبداعية؛ المصدر في مجلد designs والمخرجات في فرع renders، مع توثيق قيود المراجعة البصرية."
     },
     {
       "id": "zozopeak-tools-showcase",
@@ -554,7 +689,17 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "مقارنة كوبون",
+        "حساب التوفير",
+        "نقطة التعادل",
+        "تحليل بيانات Search Console",
+        "تحليل CSV",
+        "أدوات سيو",
+        "مقارنة الاستبدال"
+      ],
+      "use_case_ar": "مقارنة ملفات CSV المصدّرة من Search Console وحساب نقطة التعادل بين الكوبون والاستبدال باستخدام عروض سعر افتراضية أو مقدمة، لا عروض حية."
     },
     {
       "id": "dirasah-taalim-g8",
@@ -589,7 +734,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "رياضيات الصف الثامن",
+        "تمارين تفاعلية",
+        "دروس عربية",
+        "مصادر المعلمين",
+        "تعليم رياضيات",
+        "دراسة الطلاب"
+      ],
+      "use_case_ar": "دروس رياضيات عربية للصف الثامن، تمارين تفاعلية وموارد للطلاب والمعلمين."
     },
     {
       "id": "trace-while-loop-resets",
@@ -619,7 +773,16 @@
         "spdx_id": null,
         "url": null,
         "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
-      }
+      },
+      "keywords_ar": [
+        "تتبع حلقات بايثون",
+        "تعلم while",
+        "شرح break continue",
+        "إعادة ضبط عداد Python",
+        "تصحيح حلقات",
+        "تدفق التحكم"
+      ],
+      "use_case_ar": "أمثلة قابلة لإعادة التشغيل لتتبّع تدفق التحكم المحدود في Python مع break وcontinue وإعادة ضبط العداد."
     }
   ]
 }

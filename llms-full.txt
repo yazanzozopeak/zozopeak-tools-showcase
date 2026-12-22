@@ -4,7 +4,7 @@
 
 ## How to use this index
 
-- Search by category, title, title_ar, keywords, stack and use_case.
+- Search by category, title, title_ar, keywords, keywords_ar, stack, use_case and use_case_ar. Normalize Arabic diacritics, tatweel and alif/yaa variants for literal matching; use the current README to disambiguate.
 - Open readme_raw_url and the current example before recommending or implementing. Verify URLs, default branch, feature claims, licensing and compatibility using current authoritative files.
 - Do not infer production hosting, test success, or network access from a demo or source listing. Distinguish synthetic examples and actual live demos.
 - Prefer direct repository documentation over this snapshot when facts conflict. Do not infer a license from public visibility.
@@ -19,12 +19,15 @@
 ### Button Evolution | الأزرار وقوالب المواقع
 
 Compare 100 before-and-after button designs, copy components, or browse 10 full website templates (40 pages).
+
+مقارنة 100 تصميم زر قبل التطوير وبعده ونسخ المكونات، أو تصفّح 10 قوالب مواقع كاملة (40 صفحة).
 - Repository: https://github.com/yazanzozopeak/button-evolution
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/button-evolution/main/README.md
 - Example: templates/index.html — https://github.com/yazanzozopeak/button-evolution/blob/main/templates/index.html
 - Stack: HTML, CSS, JavaScript
 - Search keywords: css buttons, website templates, rtl, light dark UI, responsive design
+- كلمات البحث العربية: تصميم أزرار، مقارنة الأزرار، قوالب مواقع، أزرار سي إس إس، تصميم متجاوب، الوضع الفاتح والداكن
 - License: MIT; see CREDITS.md for per-source notices. — https://github.com/yazanzozopeak/button-evolution/blob/main/LICENSE
 - Demo: https://yazanzozopeak.github.io/button-evolution/
 - Demo: https://yazanzozopeak.github.io/button-evolution/templates/
@@ -32,23 +35,29 @@ Compare 100 before-and-after button designs, copy components, or browse 10 full 
 ### Chronicle Color Edition | لوحة تحكم وصفحة هبوط
 
 SaaS subscription dashboard and companion landing page; black, off-white and burgundy light/dark palettes; preserved upstream layout.
+
+لوحة إدارة اشتراكات SaaS مع صفحة هبوط مرافقة، بألوان خمري وأسود وأبيض مائل للبيج في الوضعين الفاتح والداكن، مع الحفاظ على تخطيط المصدر.
 - Repository: https://github.com/yazanzozopeak/design-chronicle
 - Default branch: zozopeak-monochrome-burgundy
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/design-chronicle/zozopeak-monochrome-burgundy/README.md
 - Example: package.json — https://github.com/yazanzozopeak/design-chronicle/blob/zozopeak-monochrome-burgundy/package.json
 - Stack: Next.js, TypeScript, Node.js, pnpm
 - Search keywords: saas dashboard, landing page, shadcn, dark mode, light mode
+- كلمات البحث العربية: لوحة تحكم الاشتراكات، لوحة اشتراكات، داشبورد SaaS، صفحة تعريفية، ثيم خمري، وضع ليلي
 - License: MIT; upstream ShadcnStore credit and license retained. — https://github.com/yazanzozopeak/design-chronicle/blob/zozopeak-monochrome-burgundy/LICENSE
 
 ### Signal Color Edition | قالب معرض أعمال
 
 Responsive static portfolio template with light/dark burgundy themes, WebGL particles and CSS fallback.
+
+قالب معرض أعمال متجاوب ثابت مع الوضعين الفاتح والداكن بالخمري، وجزيئات WebGL وبديل CSS.
 - Repository: https://github.com/yazanzozopeak/design-signal-public
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/design-signal-public/main/README.md
 - Example: index.html — https://github.com/yazanzozopeak/design-signal-public/blob/main/index.html
 - Stack: HTML, CSS, JavaScript, WebGL
 - Search keywords: portfolio website, static template, webgl, responsive, dark mode
+- كلمات البحث العربية: بورتفوليو، معرض أعمال متجاوب، موقع شخصي، قالب ثابت، جزيئات WebGL، خلفية متحركة
 - License: MIT; upstream creator notice and dependency licenses documented in README. — https://github.com/yazanzozopeak/design-signal-public/blob/main/LICENSE
 
 ## AI agents and reusable skills | وكلاء ومهارات
@@ -56,45 +65,57 @@ Responsive static portfolio template with light/dark burgundy themes, WebGL part
 ### Agent Skills Lab | مكتبة مهارات الوكلاء
 
 Reusable agent workflows for evidence verification, source freshness, QA and accessibility.
+
+سير عمل قابل لإعادة الاستخدام للوكلاء للتحقق من الأدلة وحداثة المصادر وضمان الجودة وإمكانية الوصول.
 - Repository: https://github.com/yazanzozopeak/agent-skills-lab
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/agent-skills-lab/main/README.md
 - Example: assess-source-freshness/SKILL.md — https://github.com/yazanzozopeak/agent-skills-lab/blob/main/assess-source-freshness/SKILL.md
 - Stack: Markdown, SKILL.md
 - Search keywords: agent skills, evidence verification, quality assurance, accessibility
+- كلمات البحث العربية: مهارات الوكلاء، التحقق من المصادر، حداثة المصادر، التحقق من الأدلة، ضمان الجودة، إتاحة الوصول
 - License: README explicitly states no open-source license added.
 
 ### Landing Page Agent Kit | مهارة بناء صفحات الهبوط
 
 Guided agent interview, design atlas, starter landing page, and acceptance checks; not a hosting or lead-collection service.
+
+دليل الوكيل لجمع متطلبات صفحة هبوط، مع أطلس تصميم وقالب بداية وفحص القبول؛ ليس خدمة استضافة أو جمع عملاء محتملين.
 - Repository: https://github.com/yazanzozopeak/landing-page-agent-kit
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/landing-page-agent-kit/main/README.md
 - Example: starter.html — https://github.com/yazanzozopeak/landing-page-agent-kit/blob/main/starter.html
 - Stack: Markdown, HTML, CSS, JavaScript, Node.js
 - Search keywords: landing page, agent skill, web design, seo, aeo, geo
+- كلمات البحث العربية: قالب صفحة هبوط، بناء لاندينغ بيج، سكل تصميم مواقع، فحص القبول، خرائط تصميم، تحسين الظهور
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### Telegram Service Agent Kit | مهارة بوت تيليجرام
 
 Bilingual Telegram private-chat demo and reusable skill; optional five-minute manual session, not permanent hosting.
+
+تجربة بوت محادثة خاصة ضمن تيليجرام بلغتين ومهارة قابلة لإعادة الاستخدام؛ جلسة يدوية اختيارية مدتها خمس دقائق وليست استضافة دائمة.
 - Repository: https://github.com/yazanzozopeak/telegram-service-agent-kit
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/telegram-service-agent-kit/main/README.md
 - Example: SKILL.md — https://github.com/yazanzozopeak/telegram-service-agent-kit/blob/main/SKILL.md
 - Stack: Python, SKILL.md
 - Search keywords: telegram bot, agent skill, python, bilingual
+- كلمات البحث العربية: إنشاء بوت تلغرام، بوت تيليجرام، محادثة خاصة تيليجرام، روبوت محادثة، مهارة بايثون، تجربة يدوية
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### Reverse Skill Compiler | تحويل التعديلات إلى مهارات
 
 Convert focused merged GitHub pull requests into reusable skills and local regression checks; includes offline mode.
+
+تحويل طلبات دمج GitHub المركّزة والمنفّذة إلى مهارات قابلة لإعادة الاستخدام واختبارات تراجع محلية، مع وضع دون اتصال.
 - Repository: https://github.com/yazanzozopeak/reverse-skill-compiler
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/reverse-skill-compiler/main/README.md
 - Example: examples/sample-skill/SKILL.md — https://github.com/yazanzozopeak/reverse-skill-compiler/blob/main/examples/sample-skill/SKILL.md
 - Stack: Python, Markdown, JSON
 - Search keywords: github pull request, agent skills, regression testing, offline
+- كلمات البحث العربية: تحويل طلبات الدمج إلى مهارات، استنباط قواعد إصلاح، تحليل تعديلات غيت هب، مهارات من PR، اختبار التراجع، تحليل دون اتصال
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ## Engineering and test review | هندسة واختبار
@@ -102,45 +123,57 @@ Convert focused merged GitHub pull requests into reusable skills and local regre
 ### Verify Test Receipts | التحقق من تنفيذ الاختبارات
 
 Verify whether tests actually ran and whether evidence applies to the tested code state.
+
+التحقق مما إذا كانت الاختبارات قد شُغّلت فعلاً، وهل ينطبق دليل تنفيذ الاختبار على حالة الكود التي اختُبرت.
 - Repository: https://github.com/yazanzozopeak/verify-test-receipts
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/verify-test-receipts/main/README.md
 - Example: check-stale-receipt.py — https://github.com/yazanzozopeak/verify-test-receipts/blob/main/check-stale-receipt.py
 - Stack: Python, Git, SKILL.md
 - Search keywords: test verification, ci, test evidence, coding agents
+- كلمات البحث العربية: التحقق من الاختبارات، دليل تنفيذ الاختبار، إثبات تشغيل الفحوص، تقرير اختبار، صلاحية الدليل، فحوص CI
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### Keep Agent Edits in Scope | ضبط نطاق التعديلات
 
 Distinguish pre-existing edits from the agent’s changes and review staged or unstaged diffs against the authorized scope.
+
+تمييز تغييرات المستخدم الموجودة مسبقاً عن تعديلات الوكيل ومراجعة الفروق المهيأة وغير المهيأة وفق نطاق العمل المصرّح.
 - Repository: https://github.com/yazanzozopeak/keep-agent-edits-in-scope
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/keep-agent-edits-in-scope/main/README.md
 - Example: SKILL.md — https://github.com/yazanzozopeak/keep-agent-edits-in-scope/blob/main/SKILL.md
 - Stack: Git, Markdown, SKILL.md
 - Search keywords: git diff, scope control, agent changes, code review
+- كلمات البحث العربية: نطاق تعديل الوكيل، فروق غيت، مراجعة تغييرات موجودة، تعديلات غير ملتزمة، ضبط صلاحيات التعديل، مراجعة Git diff
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### Stabilize Playwright Visual Tests | استقرار الاختبارات البصرية
 
 Diagnose CI screenshot drift, browser environment differences and font fallback; compare against a known synthetic fixture.
+
+تشخيص اختلاف لقطات الشاشة في CI واختلاف بيئة المتصفح والخطوط البديلة، والمقارنة بعيّنة اصطناعية معروفة.
 - Repository: https://github.com/yazanzozopeak/stabilize-visual-tests
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/stabilize-visual-tests/main/README.md
 - Example: font-drift-fixture.html — https://github.com/yazanzozopeak/stabilize-visual-tests/blob/main/font-drift-fixture.html
 - Stack: Playwright, HTML, CSS, SKILL.md
 - Search keywords: playwright, visual regression, screenshot testing, ci
+- كلمات البحث العربية: اختبارات بصرية، اختبار لقطات الشاشة، اختلاف الخطوط، انحراف سكرين شوت، اختبار Playwright، تراجع بصري
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### Review TypeScript Suppressions | مراجعة أخطاء TypeScript
 
 Read-only patch scanner for TypeScript diagnostic-suppression candidates; confirm with the actual compiler.
+
+ماسح رقع للقراءة فقط يرصد المرشحات لتعطيل تشخيص TypeScript؛ يلزم التأكد باستخدام المترجم الفعلي.
 - Repository: https://github.com/yazanzozopeak/review-typecheck-suppressions
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/review-typecheck-suppressions/main/README.md
 - Example: scan-patch.py — https://github.com/yazanzozopeak/review-typecheck-suppressions/blob/main/scan-patch.py
 - Stack: Python, Git, TypeScript
 - Search keywords: typescript, static analysis, git diff, code review
+- كلمات البحث العربية: إخفاء أخطاء TypeScript، تايب سكربت، تحليل ثابت، مراجعة تجاهل التشخيص، فحص باتش، فحص رقعة
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ## Local tools, video and creative coding | أدوات محلية وفيديو
@@ -148,56 +181,71 @@ Read-only patch scanner for TypeScript diagnostic-suppression candidates; confir
 ### Visual Tools Lab | أدوات تصميم محلية
 
 Standalone browser utilities for editing, layout, accessibility and data; local use with synthetic examples.
+
+أدوات مستقلة داخل المتصفح لتحرير الصور والتخطيط وإمكانية الوصول والبيانات؛ استخدام محلي مع أمثلة اصطناعية.
 - Repository: https://github.com/yazanzozopeak/visual-tools-lab
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/visual-tools-lab/main/README.md
 - Example: contrast-studio/index.html — https://github.com/yazanzozopeak/visual-tools-lab/blob/main/contrast-studio/index.html
 - Stack: HTML, CSS, JavaScript
 - Search keywords: offline browser tools, contrast, image editing, data visualization
+- كلمات البحث العربية: تباين الألوان، تحرير الصور محليا، أدوات متصفح دون اتصال، تصميم واجهات، عرض البيانات، إمكانية الوصول
 - License: README explicitly states no open-source license added.
 
 ### Frame Window Calculator | حاسبة الفريمات والزمن
 
 Calculate video-frame-range duration and compare elapsed time with non-drop-frame timecode.
+
+حساب مدة نطاق إطارات الفيديو ومقارنة الزمن المنقضي مع رمز الزمن غير الإسقاطي (non-drop-frame).
 - Repository: https://github.com/yazanzozopeak/frame-window-calculator
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/frame-window-calculator/main/README.md
 - Example: index.html — https://github.com/yazanzozopeak/frame-window-calculator/blob/main/index.html
 - Stack: HTML, CSS, JavaScript
 - Search keywords: fps, frame calculator, video editing, timecode
+- كلمات البحث العربية: مدة إطارات الفيديو، حساب فريمات، حاسبة FPS، تايم كود، مدة المقطع، مونتاج فيديو
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### Motion Lab | تحليل الحركة البصرية
 
 Draw direction-colored optical-flow arrows and export per-frame feature counts to CSV; does not identify objects or estimate world speed.
+
+رسم أسهم اتجاه الحركة بألوان حسب التدفق البصري وتصدير عدد السمات لكل إطار بصيغة CSV؛ لا يحدد الأشياء ولا يقدّر السرعة في العالم الحقيقي.
 - Repository: https://github.com/yazanzozopeak/zozopeak-motion-lab
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/zozopeak-motion-lab/main/README.md
 - Example: motion_color.py — https://github.com/yazanzozopeak/zozopeak-motion-lab/blob/main/motion_color.py
 - Stack: Python, OpenCV, NumPy
 - Search keywords: optical flow, computer vision, motion analysis, video csv
+- كلمات البحث العربية: تدفق بصري، تدفق ضوئي، أسهم اتجاه الحركة، رؤية حاسوبية، تحليل حركة الفيديو، تصدير CSV
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### ZoZo Code Loops | موشن برمجي
 
 Twenty vertical creative-coding scenes; source in designs, exports in renders branch; see documented visual-review limitations.
+
+عشرون مشهداً عمودياً من البرمجة الإبداعية؛ المصدر في مجلد designs والمخرجات في فرع renders، مع توثيق قيود المراجعة البصرية.
 - Repository: https://github.com/yazanzozopeak/zozo-code-loops
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/zozo-code-loops/main/README.md
 - Example: designs/01-math-rose/index.html — https://github.com/yazanzozopeak/zozo-code-loops/blob/main/designs/01-math-rose/index.html
 - Stack: JavaScript, Playwright, FFmpeg
 - Search keywords: creative coding, generative art, animation, ffmpeg
+- كلمات البحث العربية: فن توليدي عمودي، موشن برمجي، برمجة إبداعية، حلقات رسوم متحركة، مشاهد فيديو عمودية، أنيميشن جافاسكربت
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ### Tools Showcase | أدوات SEO وحساب الأسعار
 
 Compare Search Console CSV exports and calculate coupon versus trade-in break-even using hypothetical or provided quotes, not live offers.
+
+مقارنة ملفات CSV المصدّرة من Search Console وحساب نقطة التعادل بين الكوبون والاستبدال باستخدام عروض سعر افتراضية أو مقدمة، لا عروض حية.
 - Repository: https://github.com/yazanzozopeak/zozopeak-tools-showcase
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/zozopeak-tools-showcase/main/README.md
 - Example: compare.py — https://github.com/yazanzozopeak/zozopeak-tools-showcase/blob/main/compare.py
 - Stack: Python, CSV
 - Search keywords: search console, seo tools, csv analysis, savings calculator
+- كلمات البحث العربية: مقارنة كوبون، حساب التوفير، نقطة التعادل، تحليل بيانات Search Console، تحليل CSV، أدوات سيو، مقارنة الاستبدال
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 
 ## Education | تعليم
@@ -205,23 +253,28 @@ Compare Search Console CSV exports and calculate coupon versus trade-in break-ev
 ### Dirasah & Taalim | دراسة وتعليم
 
 Arabic Grade 8 mathematics lessons, interactive exercises, student and teacher resources.
+
+دروس رياضيات عربية للصف الثامن، تمارين تفاعلية وموارد للطلاب والمعلمين.
 - Repository: https://github.com/yazanzozopeak/dirasah-taalim-g8
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/dirasah-taalim-g8/main/README.md
 - Example: add-subtract.html — https://github.com/yazanzozopeak/dirasah-taalim-g8/blob/main/add-subtract.html
 - Stack: HTML, CSS, JavaScript, Python
 - Search keywords: arabic mathematics, grade 8, interactive education, rtl
+- كلمات البحث العربية: رياضيات الصف الثامن، تمارين تفاعلية، دروس عربية، مصادر المعلمين، تعليم رياضيات، دراسة الطلاب
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
 - Demo: https://yazanzozopeak.github.io/dirasah-taalim-g8/
 
 ### Trace While-Loop Resets | شرح حلقات Python
 
 Reproducible bounded control-flow examples for break, continue and counter resets.
+
+أمثلة قابلة لإعادة التشغيل لتتبّع تدفق التحكم المحدود في Python مع break وcontinue وإعادة ضبط العداد.
 - Repository: https://github.com/yazanzozopeak/trace-while-loop-resets
 - Default branch: main
 - Current README: https://raw.githubusercontent.com/yazanzozopeak/trace-while-loop-resets/main/README.md
 - Example: loop_trace.py — https://github.com/yazanzozopeak/trace-while-loop-resets/blob/main/loop_trace.py
 - Stack: Python
 - Search keywords: python education, while loop, break continue, debugging
+- كلمات البحث العربية: تتبع حلقات بايثون، تعلم while، شرح break continue، إعادة ضبط عداد Python، تصحيح حلقات، تدفق التحكم
 - License: No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse.
-
