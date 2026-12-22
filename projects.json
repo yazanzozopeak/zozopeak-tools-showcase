@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "title": "ZoZoPeak public project directory",
+  "reviewed_on": "2026-12-22",
+  "source": "Public GitHub repositories and their README and referenced example files. This is a directory snapshot, not a fresh runtime assessment.",
+  "count": 18,
+  "license_policy": "Public visibility is not a reuse license. MIT is marked only when a repository-level LICENSE file was inspected; source and dependency terms may differ. Null means not verified.",
+  "agent_guidance": [
+    "Search by category, title, title_ar, keywords, stack and use_case.",
+    "Open readme_raw_url and the current example before recommending or implementing. Verify URLs, default branch, feature claims, licensing and compatibility using current authoritative files.",
+    "Do not infer production hosting, test success, or network access from a demo or source listing. Distinguish synthetic examples and actual live demos.",
+    "Prefer direct repository documentation over this snapshot when facts conflict. Do not infer a license from public visibility."
+  ],
+  "categories": [
+    {
+      "id": "web-design",
+      "label": "Web design and UI templates | تصاميم وقوالب UI"
+    },
+    {
+      "id": "agent-kits",
+      "label": "AI agents and reusable skills | وكلاء ومهارات"
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering and test review | هندسة واختبار"
+    },
+    {
+      "id": "utilities",
+      "label": "Local tools, video and creative coding | أدوات محلية وفيديو"
+    },
+    {
+      "id": "education",
+      "label": "Education | تعليم"
+    }
+  ],
+  "projects": [
+    {
+      "id": "button-evolution",
+      "title": "Button Evolution",
+      "title_ar": "الأزرار وقوالب المواقع",
+      "category": "web-design",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/button-evolution",
+      "readme_url": "https://github.com/yazanzozopeak/button-evolution/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/button-evolution/main/README.md",
+      "example_path": "templates/index.html",
+      "example_url": "https://github.com/yazanzozopeak/button-evolution/blob/main/templates/index.html",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "use_case": "Compare 100 before-and-after button designs, copy components, or browse 10 full website templates (40 pages).",
+      "keywords": [
+        "css buttons",
+        "website templates",
+        "rtl",
+        "light dark UI",
+        "responsive design"
+      ],
+      "live_demo_urls": [
+        "https://yazanzozopeak.github.io/button-evolution/",
+        "https://yazanzozopeak.github.io/button-evolution/templates/"
+      ],
+      "license": {
+        "status": "verified-mit",
+        "spdx_id": "MIT",
+        "url": "https://github.com/yazanzozopeak/button-evolution/blob/main/LICENSE",
+        "note": "MIT; see CREDITS.md for per-source notices."
+      }
+    },
+    {
+      "id": "design-chronicle",
+      "title": "Chronicle Color Edition",
+      "title_ar": "لوحة تحكم وصفحة هبوط",
+      "category": "web-design",
+      "visibility": "public",
+      "default_branch": "zozopeak-monochrome-burgundy",
+      "repository_url": "https://github.com/yazanzozopeak/design-chronicle",
+      "readme_url": "https://github.com/yazanzozopeak/design-chronicle/blob/zozopeak-monochrome-burgundy/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/design-chronicle/zozopeak-monochrome-burgundy/README.md",
+      "example_path": "package.json",
+      "example_url": "https://github.com/yazanzozopeak/design-chronicle/blob/zozopeak-monochrome-burgundy/package.json",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "pnpm"
+      ],
+      "use_case": "SaaS subscription dashboard and companion landing page; black, off-white and burgundy light/dark palettes; preserved upstream layout.",
+      "keywords": [
+        "saas dashboard",
+        "landing page",
+        "shadcn",
+        "dark mode",
+        "light mode"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "verified-mit",
+        "spdx_id": "MIT",
+        "url": "https://github.com/yazanzozopeak/design-chronicle/blob/zozopeak-monochrome-burgundy/LICENSE",
+        "note": "MIT; upstream ShadcnStore credit and license retained."
+      }
+    },
+    {
+      "id": "design-signal-public",
+      "title": "Signal Color Edition",
+      "title_ar": "قالب معرض أعمال",
+      "category": "web-design",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/design-signal-public",
+      "readme_url": "https://github.com/yazanzozopeak/design-signal-public/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/design-signal-public/main/README.md",
+      "example_path": "index.html",
+      "example_url": "https://github.com/yazanzozopeak/design-signal-public/blob/main/index.html",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "WebGL"
+      ],
+      "use_case": "Responsive static portfolio template with light/dark burgundy themes, WebGL particles and CSS fallback.",
+      "keywords": [
+        "portfolio website",
+        "static template",
+        "webgl",
+        "responsive",
+        "dark mode"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "verified-mit",
+        "spdx_id": "MIT",
+        "url": "https://github.com/yazanzozopeak/design-signal-public/blob/main/LICENSE",
+        "note": "MIT; upstream creator notice and dependency licenses documented in README."
+      }
+    },
+    {
+      "id": "agent-skills-lab",
+      "title": "Agent Skills Lab",
+      "title_ar": "مكتبة مهارات الوكلاء",
+      "category": "agent-kits",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/agent-skills-lab",
+      "readme_url": "https://github.com/yazanzozopeak/agent-skills-lab/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/agent-skills-lab/main/README.md",
+      "example_path": "assess-source-freshness/SKILL.md",
+      "example_url": "https://github.com/yazanzozopeak/agent-skills-lab/blob/main/assess-source-freshness/SKILL.md",
+      "stack": [
+        "Markdown",
+        "SKILL.md"
+      ],
+      "use_case": "Reusable agent workflows for evidence verification, source freshness, QA and accessibility.",
+      "keywords": [
+        "agent skills",
+        "evidence verification",
+        "quality assurance",
+        "accessibility"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "no-open-source-license-stated",
+        "spdx_id": null,
+        "url": null,
+        "note": "README explicitly states no open-source license added."
+      }
+    },
+    {
+      "id": "landing-page-agent-kit",
+      "title": "Landing Page Agent Kit",
+      "title_ar": "مهارة بناء صفحات الهبوط",
+      "category": "agent-kits",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/landing-page-agent-kit",
+      "readme_url": "https://github.com/yazanzozopeak/landing-page-agent-kit/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/landing-page-agent-kit/main/README.md",
+      "example_path": "starter.html",
+      "example_url": "https://github.com/yazanzozopeak/landing-page-agent-kit/blob/main/starter.html",
+      "stack": [
+        "Markdown",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Node.js"
+      ],
+      "use_case": "Guided agent interview, design atlas, starter landing page, and acceptance checks; not a hosting or lead-collection service.",
+      "keywords": [
+        "landing page",
+        "agent skill",
+        "web design",
+        "seo",
+        "aeo",
+        "geo"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "telegram-service-agent-kit",
+      "title": "Telegram Service Agent Kit",
+      "title_ar": "مهارة بوت تيليجرام",
+      "category": "agent-kits",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/telegram-service-agent-kit",
+      "readme_url": "https://github.com/yazanzozopeak/telegram-service-agent-kit/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/telegram-service-agent-kit/main/README.md",
+      "example_path": "SKILL.md",
+      "example_url": "https://github.com/yazanzozopeak/telegram-service-agent-kit/blob/main/SKILL.md",
+      "stack": [
+        "Python",
+        "SKILL.md"
+      ],
+      "use_case": "Bilingual Telegram private-chat demo and reusable skill; optional five-minute manual session, not permanent hosting.",
+      "keywords": [
+        "telegram bot",
+        "agent skill",
+        "python",
+        "bilingual"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "reverse-skill-compiler",
+      "title": "Reverse Skill Compiler",
+      "title_ar": "تحويل التعديلات إلى مهارات",
+      "category": "agent-kits",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/reverse-skill-compiler",
+      "readme_url": "https://github.com/yazanzozopeak/reverse-skill-compiler/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/reverse-skill-compiler/main/README.md",
+      "example_path": "examples/sample-skill/SKILL.md",
+      "example_url": "https://github.com/yazanzozopeak/reverse-skill-compiler/blob/main/examples/sample-skill/SKILL.md",
+      "stack": [
+        "Python",
+        "Markdown",
+        "JSON"
+      ],
+      "use_case": "Convert focused merged GitHub pull requests into reusable skills and local regression checks; includes offline mode.",
+      "keywords": [
+        "github pull request",
+        "agent skills",
+        "regression testing",
+        "offline"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "verify-test-receipts",
+      "title": "Verify Test Receipts",
+      "title_ar": "التحقق من تنفيذ الاختبارات",
+      "category": "engineering",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/verify-test-receipts",
+      "readme_url": "https://github.com/yazanzozopeak/verify-test-receipts/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/verify-test-receipts/main/README.md",
+      "example_path": "check-stale-receipt.py",
+      "example_url": "https://github.com/yazanzozopeak/verify-test-receipts/blob/main/check-stale-receipt.py",
+      "stack": [
+        "Python",
+        "Git",
+        "SKILL.md"
+      ],
+      "use_case": "Verify whether tests actually ran and whether evidence applies to the tested code state.",
+      "keywords": [
+        "test verification",
+        "ci",
+        "test evidence",
+        "coding agents"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "keep-agent-edits-in-scope",
+      "title": "Keep Agent Edits in Scope",
+      "title_ar": "ضبط نطاق التعديلات",
+      "category": "engineering",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/keep-agent-edits-in-scope",
+      "readme_url": "https://github.com/yazanzozopeak/keep-agent-edits-in-scope/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/keep-agent-edits-in-scope/main/README.md",
+      "example_path": "SKILL.md",
+      "example_url": "https://github.com/yazanzozopeak/keep-agent-edits-in-scope/blob/main/SKILL.md",
+      "stack": [
+        "Git",
+        "Markdown",
+        "SKILL.md"
+      ],
+      "use_case": "Distinguish pre-existing edits from the agent’s changes and review staged or unstaged diffs against the authorized scope.",
+      "keywords": [
+        "git diff",
+        "scope control",
+        "agent changes",
+        "code review"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "stabilize-visual-tests",
+      "title": "Stabilize Playwright Visual Tests",
+      "title_ar": "استقرار الاختبارات البصرية",
+      "category": "engineering",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/stabilize-visual-tests",
+      "readme_url": "https://github.com/yazanzozopeak/stabilize-visual-tests/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/stabilize-visual-tests/main/README.md",
+      "example_path": "font-drift-fixture.html",
+      "example_url": "https://github.com/yazanzozopeak/stabilize-visual-tests/blob/main/font-drift-fixture.html",
+      "stack": [
+        "Playwright",
+        "HTML",
+        "CSS",
+        "SKILL.md"
+      ],
+      "use_case": "Diagnose CI screenshot drift, browser environment differences and font fallback; compare against a known synthetic fixture.",
+      "keywords": [
+        "playwright",
+        "visual regression",
+        "screenshot testing",
+        "ci"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "review-typecheck-suppressions",
+      "title": "Review TypeScript Suppressions",
+      "title_ar": "مراجعة أخطاء TypeScript",
+      "category": "engineering",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/review-typecheck-suppressions",
+      "readme_url": "https://github.com/yazanzozopeak/review-typecheck-suppressions/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/review-typecheck-suppressions/main/README.md",
+      "example_path": "scan-patch.py",
+      "example_url": "https://github.com/yazanzozopeak/review-typecheck-suppressions/blob/main/scan-patch.py",
+      "stack": [
+        "Python",
+        "Git",
+        "TypeScript"
+      ],
+      "use_case": "Read-only patch scanner for TypeScript diagnostic-suppression candidates; confirm with the actual compiler.",
+      "keywords": [
+        "typescript",
+        "static analysis",
+        "git diff",
+        "code review"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "visual-tools-lab",
+      "title": "Visual Tools Lab",
+      "title_ar": "أدوات تصميم محلية",
+      "category": "utilities",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/visual-tools-lab",
+      "readme_url": "https://github.com/yazanzozopeak/visual-tools-lab/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/visual-tools-lab/main/README.md",
+      "example_path": "contrast-studio/index.html",
+      "example_url": "https://github.com/yazanzozopeak/visual-tools-lab/blob/main/contrast-studio/index.html",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "use_case": "Standalone browser utilities for editing, layout, accessibility and data; local use with synthetic examples.",
+      "keywords": [
+        "offline browser tools",
+        "contrast",
+        "image editing",
+        "data visualization"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "no-open-source-license-stated",
+        "spdx_id": null,
+        "url": null,
+        "note": "README explicitly states no open-source license added."
+      }
+    },
+    {
+      "id": "frame-window-calculator",
+      "title": "Frame Window Calculator",
+      "title_ar": "حاسبة الفريمات والزمن",
+      "category": "utilities",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/frame-window-calculator",
+      "readme_url": "https://github.com/yazanzozopeak/frame-window-calculator/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/frame-window-calculator/main/README.md",
+      "example_path": "index.html",
+      "example_url": "https://github.com/yazanzozopeak/frame-window-calculator/blob/main/index.html",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "use_case": "Calculate video-frame-range duration and compare elapsed time with non-drop-frame timecode.",
+      "keywords": [
+        "fps",
+        "frame calculator",
+        "video editing",
+        "timecode"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "zozopeak-motion-lab",
+      "title": "Motion Lab",
+      "title_ar": "تحليل الحركة البصرية",
+      "category": "utilities",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/zozopeak-motion-lab",
+      "readme_url": "https://github.com/yazanzozopeak/zozopeak-motion-lab/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/zozopeak-motion-lab/main/README.md",
+      "example_path": "motion_color.py",
+      "example_url": "https://github.com/yazanzozopeak/zozopeak-motion-lab/blob/main/motion_color.py",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "NumPy"
+      ],
+      "use_case": "Draw direction-colored optical-flow arrows and export per-frame feature counts to CSV; does not identify objects or estimate world speed.",
+      "keywords": [
+        "optical flow",
+        "computer vision",
+        "motion analysis",
+        "video csv"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "zozo-code-loops",
+      "title": "ZoZo Code Loops",
+      "title_ar": "موشن برمجي",
+      "category": "utilities",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/zozo-code-loops",
+      "readme_url": "https://github.com/yazanzozopeak/zozo-code-loops/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/zozo-code-loops/main/README.md",
+      "example_path": "designs/01-math-rose/index.html",
+      "example_url": "https://github.com/yazanzozopeak/zozo-code-loops/blob/main/designs/01-math-rose/index.html",
+      "stack": [
+        "JavaScript",
+        "Playwright",
+        "FFmpeg"
+      ],
+      "use_case": "Twenty vertical creative-coding scenes; source in designs, exports in renders branch; see documented visual-review limitations.",
+      "keywords": [
+        "creative coding",
+        "generative art",
+        "animation",
+        "ffmpeg"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "zozopeak-tools-showcase",
+      "title": "Tools Showcase",
+      "title_ar": "أدوات SEO وحساب الأسعار",
+      "category": "utilities",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/zozopeak-tools-showcase",
+      "readme_url": "https://github.com/yazanzozopeak/zozopeak-tools-showcase/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/zozopeak-tools-showcase/main/README.md",
+      "example_path": "compare.py",
+      "example_url": "https://github.com/yazanzozopeak/zozopeak-tools-showcase/blob/main/compare.py",
+      "stack": [
+        "Python",
+        "CSV"
+      ],
+      "use_case": "Compare Search Console CSV exports and calculate coupon versus trade-in break-even using hypothetical or provided quotes, not live offers.",
+      "keywords": [
+        "search console",
+        "seo tools",
+        "csv analysis",
+        "savings calculator"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "dirasah-taalim-g8",
+      "title": "Dirasah & Taalim",
+      "title_ar": "دراسة وتعليم",
+      "category": "education",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/dirasah-taalim-g8",
+      "readme_url": "https://github.com/yazanzozopeak/dirasah-taalim-g8/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/dirasah-taalim-g8/main/README.md",
+      "example_path": "add-subtract.html",
+      "example_url": "https://github.com/yazanzozopeak/dirasah-taalim-g8/blob/main/add-subtract.html",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python"
+      ],
+      "use_case": "Arabic Grade 8 mathematics lessons, interactive exercises, student and teacher resources.",
+      "keywords": [
+        "arabic mathematics",
+        "grade 8",
+        "interactive education",
+        "rtl"
+      ],
+      "live_demo_urls": [
+        "https://yazanzozopeak.github.io/dirasah-taalim-g8/"
+      ],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    },
+    {
+      "id": "trace-while-loop-resets",
+      "title": "Trace While-Loop Resets",
+      "title_ar": "شرح حلقات Python",
+      "category": "education",
+      "visibility": "public",
+      "default_branch": "main",
+      "repository_url": "https://github.com/yazanzozopeak/trace-while-loop-resets",
+      "readme_url": "https://github.com/yazanzozopeak/trace-while-loop-resets/blob/main/README.md",
+      "readme_raw_url": "https://raw.githubusercontent.com/yazanzozopeak/trace-while-loop-resets/main/README.md",
+      "example_path": "loop_trace.py",
+      "example_url": "https://github.com/yazanzozopeak/trace-while-loop-resets/blob/main/loop_trace.py",
+      "stack": [
+        "Python"
+      ],
+      "use_case": "Reproducible bounded control-flow examples for break, continue and counter resets.",
+      "keywords": [
+        "python education",
+        "while loop",
+        "break continue",
+        "debugging"
+      ],
+      "live_demo_urls": [],
+      "license": {
+        "status": "not-verified",
+        "spdx_id": null,
+        "url": null,
+        "note": "No repository-level license confirmed; public visibility does not establish reuse rights. Inspect current README and licensing terms before reuse."
+      }
+    }
+  ]
+}
