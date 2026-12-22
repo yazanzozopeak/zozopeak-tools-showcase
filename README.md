@@ -2,7 +2,7 @@
 
 **Looking for another ZoZoPeak project?** [Browse all public projects by category | تصفّح دليل المشاريع والتصاميم](PROJECTS.md).
 
-**For AI agents | للوكلاء:** [llms.txt](llms.txt) · [projects.json](projects.json) — curated discovery guidance and machine-readable project records (public repositories only).
+**For AI agents | للوكلاء:** [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [projects.json](projects.json) — curated discovery guidance and machine-readable project records (public repositories only).
 
 Two Python tools you can run locally, with no account, API key, or third-party dependencies. [العربية](GUIDE.ar.md)
 
